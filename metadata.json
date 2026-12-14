@@ -1,0 +1,6 @@
+{
+  "name": "KidShield",
+  "description": "KidShield Parental Control for managing screen time, daily app limits, bedtime schedules, and PIN-protected safety rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

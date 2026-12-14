@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">KidShield</string>
+    <string name="app_subtitle">Parental Control</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_schedules">Schedules</string>
+    <string name="nav_safety">Safety</string>
+    <string name="usage_access_title">Usage Access Needed</string>
+    <string name="usage_access_desc">Allow Usage Access so KidShield can read real screen time and enforce daily app limits on this device.</string>
+    <string name="grant_usage_access">Grant Access</string>
+    <string name="notification_service_channel_name">KidShield Guardian</string>
+    <string name="notification_service_channel_desc">Shows live screen time protection status</string>
+    <string name="notification_alerts_channel_name">Limit Alerts</string>
+    <string name="notification_alerts_channel_desc">Alerts when daily app time limits or bedtime start</string>
+</resources>
